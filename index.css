@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    color: #333;
+}
+
+.wrapper {
+    max-width: 550px;
+    margin: 0 auto; 
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 30px; 
+    background-color: #ddd;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#num-input {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-size: 60px;
+    width: 100px;
+    height: 100px;
+    text-align: end;
+    border-radius: 4px;
+    border: 2px solid #ccc;
+}
+
+#convert-btn {
+    padding: 8px 22px;
+    margin-top: 6px;
+    background-color: #555;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    color: #eee; 
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#convert-btn:hover {
+    background-color: #444;
+}
+
+main ul li {
+    background-color: #ddd;
+    padding: 15px 30px; 
+    
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    margin: 10px 0px;
+}
+
+p {
+    
+}
